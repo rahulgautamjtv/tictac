@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | Ultimate Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>TIC <span>TAC</span> TOE</h1>
+        <p>ULTIMATE GAMING EXPERIENCE</p>
+    </header>
+
+    <main class="game-card">
+
+        <div class="mode">
+            <label for="gameMode">Select Game Mode</label>
+            <select id="gameMode">
+                <option value="pvp">Player vs Player</option>
+                <option value="ai">Player vs Computer</option>
+            </select>
+        </div>
+
+        <div class="scoreboard">
+            <div class="score x-score">
+                <h3>PLAYER X</h3>
+                <span id="scoreX">0</span>
+            </div>
+
+            <div class="score draw-score">
+                <h3>DRAW</h3>
+                <span id="scoreDraw">0</span>
+            </div>
+
+            <div class="score o-score">
+                <h3 id="playerOTitle">PLAYER O</h3>
+                <span id="scoreO">0</span>
+            </div>
+        </div>
+
+        <div class="status" id="status">
+            Player X's Turn
+        </div>
+
+        <div class="board" id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </div>
+
+        <div class="buttons">
+            <button id="restartBtn" class="restart">
+                ↻ Restart Round
+            </button>
+
+            <button id="newGameBtn" class="new-game">
+                + New Game
+            </button>
+        </div>
+
+    </main>
+
+    <footer>
+        Designed by Rahul Kumar Gautam
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
